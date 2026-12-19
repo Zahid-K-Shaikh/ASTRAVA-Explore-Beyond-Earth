@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ASTRAVA" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/astrava_bg</item>
+        <item name="android:statusBarColor">@color/astrava_bg</item>
+        <item name="android:navigationBarColor">@color/astrava_surface_low</item>
+    </style>
+</resources>

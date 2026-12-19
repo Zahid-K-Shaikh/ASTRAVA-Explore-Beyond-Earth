@@ -1,0 +1,6 @@
+-keepattributes *Annotation*, Signature
+-keepclassmembers class kotlinx.serialization.** { *; }
+-keepclassmembers class com.astrava.explorer.core.network.** { *; }
+-dontwarn okhttp3.**
+-dontwarn okio.**
+-dontwarn retrofit2.**

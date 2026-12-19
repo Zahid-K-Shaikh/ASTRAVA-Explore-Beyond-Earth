@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="astrava_bg">#050816</color>
+    <color name="astrava_surface_low">#0B1225</color>
+    <color name="astrava_primary">#4D8DFF</color>
+    <color name="astrava_secondary">#9875FF</color>
+    <color name="astrava_tertiary">#38D399</color>
+    <color name="astrava_error">#FF6B7A</color>
+</resources>

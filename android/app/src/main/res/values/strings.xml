@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ASTRAVA</string>
+    <string name="app_tagline">Explore Beyond Earth.</string>
+    <string name="app_version">v2.4.0</string>
+</resources>

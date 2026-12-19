@@ -1,0 +1,103 @@
+# =========================
+# Environment & Secrets
+# =========================
+.env
+.env.*
+!.env.example
+*.env
+!*.env.example
+secrets.*
+credentials.*
+google-services.json
+service-account*.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.der
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+
+# =========================
+# Databases (local/private data)
+# =========================
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# =========================
+# Python / Backend
+# =========================
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+dist/
+*.egg
+pip-wheel-metadata/
+
+# =========================
+# Android / Gradle
+# =========================
+.gradle/
+**/build/
+android/local.properties
+local.properties
+.cxx/
+.externalNativeBuild/
+captures/
+.navigation/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.kotlin_module
+*.hprof
+hs_err_pid*
+replay_pid*
+output-metadata.json
+proguard_mapping.txt
+
+# Keep official Gradle wrapper binary so clones can build cleanly
+!android/gradle/wrapper/gradle-wrapper.jar
+
+# =========================
+# Logs & Temporary Files
+# =========================
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+
+# =========================
+# IDE & OS Files
+# =========================
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Raw Design Exports (assets already copied into android/app/src/main/res/drawable-nodpi/)
+# Remove the line below if you want to upload the original Stitch HTML/PNG exports.
+# =========================
+stitch_lumi_re_luxury_photography_portfolio (1)/

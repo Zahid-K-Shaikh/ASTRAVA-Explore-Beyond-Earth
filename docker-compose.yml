@@ -1,0 +1,37 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: astrava-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: astrava
+      POSTGRES_USER: astrava
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-astrava_dev_password}
+    ports:
+      - "5432:5432"
+    volumes:
+      - astrava_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U astrava -d astrava"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    build: ./backend
+    container_name: astrava-backend
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    env_file:
+      - ./backend/.env
+    environment:
+      DATABASE_URL: postgresql+psycopg2://astrava:${POSTGRES_PASSWORD:-astrava_dev_password}@postgres:5432/astrava
+    ports:
+      - "8000:8000"
+    command: >
+      sh -c "alembic upgrade head && uvicorn app.main:app --host 0.0.0.0 --port 8000"
+
+volumes:
+  astrava_pgdata:
